@@ -11,6 +11,9 @@
   "homepage": "https://kitbricks.com/mcp",
   "repository": "https://github.com/csidi90/kitbricks-claude-plugin",
   "privacyPolicyUrl": "https://kitbricks.com/privacy",
+  "termsOfServiceUrl": "https://kitbricks.com/terms",
+  "documentationUrl": "https://kitbricks.com/mcp",
+  "supportUrl": "https://kitbricks.com/contact",
   "license": "MIT",
   "keywords": [
     "digital products",
