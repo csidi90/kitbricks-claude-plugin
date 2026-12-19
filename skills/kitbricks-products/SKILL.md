@@ -29,4 +29,4 @@ description: Use when creating or improving a digital product on KitBricks (cour
 
 ## Finishing
 - Give the editor link after every change.
-- `publish_product` lists what is missing (for example the imprint) and returns the publish page link. The user confirms publishing there.
+- `check_publish_readiness` lists what is missing (for example the imprint) and returns the publish page link. The user confirms publishing there.

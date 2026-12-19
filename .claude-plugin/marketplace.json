@@ -11,7 +11,7 @@
       "name": "kitbricks",
       "source": "./",
       "description": "Create and manage digital products on KitBricks from a conversation: courses, e-books, planners, calculators, quizzes and prompt packs with a ready sales page. Publishing is always confirmed by you on kitbricks.com.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "homepage": "https://kitbricks.com/mcp",
       "license": "MIT"
     }
