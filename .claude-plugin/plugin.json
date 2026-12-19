@@ -1,0 +1,23 @@
+{
+  "name": "kitbricks",
+  "displayName": "KitBricks",
+  "version": "1.0.0",
+  "description": "Create and manage digital products on KitBricks from a conversation: courses, e-books, planners, calculators, quizzes and prompt packs with a ready sales page. Publishing is always confirmed by you on kitbricks.com.",
+  "author": {
+    "name": "KitBricks",
+    "email": "support@kitbricks.com",
+    "url": "https://kitbricks.com"
+  },
+  "homepage": "https://kitbricks.com/mcp",
+  "repository": "https://github.com/csidi90/kitbricks-claude-plugin",
+  "privacyPolicyUrl": "https://kitbricks.com/privacy",
+  "license": "MIT",
+  "keywords": [
+    "digital products",
+    "creators",
+    "courses",
+    "e-books",
+    "planners",
+    "calculators"
+  ]
+}

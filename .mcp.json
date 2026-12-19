@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kitbricks": {
+      "type": "http",
+      "url": "https://kitbricks.com/api/mcp"
+    }
+  }
+}
